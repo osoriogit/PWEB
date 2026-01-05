@@ -1,0 +1,309 @@
+@page "/produto/{Id:int}"
+@inject IProdutoService ProdutoService
+@inject ICarrinhoService CarrinhoService
+@inject NavigationManager Navigation
+
+<PageTitle>@(produto?.Nome ?? "Produto") - MyCOLL</PageTitle>
+
+@if (isLoading)
+{
+    <Loading />
+}
+else if (produto == null)
+{
+    <div class="alert alert-warning">
+        Produto não encontrado.
+    </div>
+}
+else
+{
+    <div class="product-detail">
+        <div class="product-detail-image">
+            @if (!string.IsNullOrEmpty(produto.ImagemUrl))
+            {
+                <img src="@produto.ImagemUrl" alt="@produto.Nome" />
+            }
+            else
+            {
+                <img src="https://via.placeholder.com/400x400?text=Sem+Imagem" alt="@produto.Nome" />
+            }
+            
+            <div class="product-badges">
+                @if (produto.Condicao == "Novo")
+                {
+                    <span class="product-badge badge-new">Novo</span>
+                }
+                else
+                {
+                    <span class="product-badge badge-used">Usado</span>
+                }
+                
+                @if (produto.ModoDisponibilizacao == "Listagem")
+                {
+                    <span class="product-badge badge-listing">Só Listagem</span>
+                }
+            </div>
+        </div>
+        
+        <div class="product-detail-info">
+            <h1>@produto.Nome</h1>
+            
+            <div class="product-meta">
+                <span class="meta-item">
+                    <strong>Categoria:</strong> @produto.CategoriaNome
+                </span>
+                @if (!string.IsNullOrEmpty(produto.PaisNome))
+                {
+                    <span class="meta-item">
+                        <strong>País:</strong> @produto.PaisNome
+                    </span>
+                }
+                @if (!string.IsNullOrEmpty(produto.TemaNome))
+                {
+                    <span class="meta-item">
+                        <strong>Tema:</strong> @produto.TemaNome
+                    </span>
+                }
+                @if (produto.Ano.HasValue)
+                {
+                    <span class="meta-item">
+                        <strong>Ano:</strong> @produto.Ano
+                    </span>
+                }
+                <span class="meta-item">
+                    <strong>Fornecedor:</strong> @produto.FornecedorNome
+                </span>
+            </div>
+            
+            <div class="product-description">
+                <h3>Descrição</h3>
+                <p>@(produto.Descricao ?? "Sem descrição disponível.")</p>
+            </div>
+            
+            @if (produto.ModoDisponibilizacao == "Venda")
+            {
+                <div class="product-price-section">
+                    <div class="product-price-large">@produto.PrecoFinal.ToString("C")</div>
+                    <div class="product-stock">
+                        @if (produto.Stock > 0)
+                        {
+                            <span class="stock-available">@produto.Stock em stock</span>
+                        }
+                        else
+                        {
+                            <span class="stock-unavailable">Esgotado</span>
+                        }
+                    </div>
+                </div>
+                
+                @if (produto.Stock > 0)
+                {
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="btn btn-secondary" @onclick="DecreaseQuantity" disabled="@(quantity <= 1)">-</button>
+                            <span>@quantity</span>
+                            <button class="btn btn-secondary" @onclick="IncreaseQuantity" disabled="@(quantity >= produto.Stock)">+</button>
+                        </div>
+                        <button class="btn btn-primary btn-lg" @onclick="AddToCart">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                }
+                
+                @if (addedToCart)
+                {
+                    <div class="alert alert-success" style="margin-top: 1rem;">
+                        Produto adicionado ao carrinho!
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="listing-only-notice">
+                    <div class="alert alert-info">
+                        Este item está apenas para listagem e não está à venda.
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+    
+    <div style="margin-top: 2rem;">
+        <button class="btn btn-outline" @onclick="GoBack">? Voltar</button>
+    </div>
+}
+
+<style>
+    .product-detail {
+        display: flex;
+        gap: 2rem;
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 2rem;
+        box-shadow: var(--shadow);
+    }
+    
+    .product-detail-image {
+        flex: 0 0 400px;
+        position: relative;
+    }
+    
+    .product-detail-image img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        border-radius: var(--border-radius);
+    }
+    
+    .product-badges {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .product-detail-info {
+        flex: 1;
+    }
+    
+    .product-detail-info h1 {
+        margin-bottom: 1rem;
+        color: var(--primary-color);
+    }
+    
+    .product-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .meta-item {
+        background-color: var(--background-color);
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius);
+        font-size: 0.9rem;
+    }
+    
+    .product-description {
+        margin-bottom: 1.5rem;
+    }
+    
+    .product-description h3 {
+        margin-bottom: 0.5rem;
+        color: var(--primary-color);
+    }
+    
+    .product-price-section {
+        margin-bottom: 1.5rem;
+    }
+    
+    .product-price-large {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--secondary-color);
+    }
+    
+    .stock-available {
+        color: var(--success-color);
+        font-weight: 500;
+    }
+    
+    .stock-unavailable {
+        color: var(--danger-color);
+        font-weight: 500;
+    }
+    
+    .product-actions {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .quantity-selector {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .quantity-selector span {
+        min-width: 40px;
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+    
+    .btn-lg {
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+    }
+    
+    @@media (max-width: 768px) {
+        .product-detail {
+            flex-direction: column;
+        }
+        
+        .product-detail-image {
+            flex: none;
+        }
+        
+        .product-detail-image img {
+            height: 300px;
+        }
+    }
+</style>
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    private ProdutoDTO? produto;
+    private bool isLoading = true;
+    private int quantity = 1;
+    private bool addedToCart = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        produto = await ProdutoService.GetProdutoAsync(Id);
+        isLoading = false;
+    }
+
+    private void IncreaseQuantity()
+    {
+        if (produto != null && quantity < produto.Stock)
+        {
+            quantity++;
+        }
+    }
+
+    private void DecreaseQuantity()
+    {
+        if (quantity > 1)
+        {
+            quantity--;
+        }
+    }
+
+    private async Task AddToCart()
+    {
+        if (produto != null)
+        {
+            await CarrinhoService.AddItemAsync(produto, quantity);
+            addedToCart = true;
+            StateHasChanged();
+            
+            await Task.Delay(2000);
+            addedToCart = false;
+            StateHasChanged();
+        }
+    }
+
+    private void GoBack()
+    {
+        Navigation.NavigateTo("/produtos");
+    }
+}

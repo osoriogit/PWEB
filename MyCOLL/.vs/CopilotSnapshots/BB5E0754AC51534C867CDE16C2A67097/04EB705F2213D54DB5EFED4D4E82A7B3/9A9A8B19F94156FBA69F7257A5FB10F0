@@ -1,0 +1,193 @@
+﻿@page "/utilizadores"
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.AspNetCore.Identity
+@inject ApplicationDbContext DbContext
+@inject UserManager<ApplicationUser> UserManager
+
+<PageTitle>Utilizadores - Gestão MyCOLL</PageTitle>
+
+<h1>Gestão de Utilizadores</h1>
+
+<div style="margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+    <select class="form-control" style="width: auto;" @onchange="OnRoleFilter">
+        <option value="">Todos os Perfis</option>
+        <option value="Administrador">Administrador</option>
+        <option value="Funcionario">Funcionário</option>
+        <option value="Cliente">Cliente</option>
+        <option value="Fornecedor">Fornecedor</option>
+    </select>
+    
+    <select class="form-control" style="width: auto;" @onchange="OnEstadoFilter">
+        <option value="">Todos os Estados</option>
+        <option value="Activo">Activo</option>
+        <option value="Inactivo">Inactivo</option>
+        <option value="Pendente">Pendente</option>
+    </select>
+</div>
+
+@if (utilizadores == null)
+{
+    <p>A carregar...</p>
+}
+else if (utilizadores.Count == 0)
+{
+    <p>Nenhum utilizador encontrado.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Empresa</th>
+                <th>Perfil</th>
+                <th>Estado</th>
+                <th>Data Registo</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in utilizadoresFiltrados)
+            {
+                <tr>
+                    <td>@user.Nome @user.Apelido</td>
+                    <td>@user.Email</td>
+                    <td>@user.NomeEmpresa</td>
+                    <td>
+                        @foreach (var role in userRoles[user.Id])
+                        {
+                            <span class="badge badge-info" style="margin-right: 0.25rem;">@role</span>
+                        }
+                    </td>
+                    <td>
+                        <span class="badge @GetEstadoBadgeClass(user.Estado)">@user.Estado</span>
+                    </td>
+                    <td>@user.DataRegisto.ToString("dd/MM/yyyy")</td>
+                    <td>
+                        <button class="btn btn-sm btn-primary" @onclick="() => ShowDetalhes(user)">Ver</button>
+                        @if (user.Estado == "Pendente" || user.Estado == "Inactivo")
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => UpdateEstado(user, \"Activo\")">Ativar</button>
+                        }
+                        else if (user.Estado == "Activo")
+                        {
+                            <button class="btn btn-sm btn-warning" @onclick="() => UpdateEstado(user, \"Inactivo\")">Desativar</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@if (selectedUser != null)
+{
+    <div class="modal-backdrop" @onclick="CloseDetalhes">
+        <div class="modal" @onclick:stopPropagation="true">
+            <div class="modal-header">
+                <h3 class="modal-title">Detalhes do Utilizador</h3>
+                <button class="modal-close" @onclick="CloseDetalhes">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: grid; gap: 0.5rem;">
+                    <div><strong>Nome:</strong> @selectedUser.Nome @selectedUser.Apelido</div>
+                    <div><strong>Email:</strong> @selectedUser.Email</div>
+                    <div><strong>Telefone:</strong> @(selectedUser.PhoneNumber ?? "N/A")</div>
+                    <div><strong>NIF:</strong> @(selectedUser.NIF ?? "N/A")</div>
+                    <div><strong>Morada:</strong> @(selectedUser.Morada ?? "N/A")</div>
+                    <div><strong>Código Postal:</strong> @(selectedUser.CodigoPostal ?? "N/A")</div>
+                    <div><strong>Cidade:</strong> @(selectedUser.Cidade ?? "N/A")</div>
+                    <div><strong>País:</strong> @(selectedUser.Pais ?? "N/A")</div>
+                    @if (!string.IsNullOrEmpty(selectedUser.NomeEmpresa))
+                    {
+                        <div><strong>Empresa:</strong> @selectedUser.NomeEmpresa</div>
+                        <div><strong>Descrição:</strong> @selectedUser.DescricaoEmpresa</div>
+                    }
+                    <div><strong>Data Registo:</strong> @selectedUser.DataRegisto.ToString("dd/MM/yyyy HH:mm")</div>
+                    <div><strong>Estado:</strong> @selectedUser.Estado</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" @onclick="CloseDetalhes">Fechar</button>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private List<ApplicationUser>? utilizadores;
+    private List<ApplicationUser> utilizadoresFiltrados = new();
+    private Dictionary<string, List<string>> userRoles = new();
+    private ApplicationUser? selectedUser;
+    private string? roleFilter;
+    private string? estadoFilter;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        utilizadores = await DbContext.Users
+            .OrderByDescending(u => u.DataRegisto)
+            .ToListAsync();
+
+        userRoles.Clear();
+        foreach (var user in utilizadores)
+        {
+            var roles = await UserManager.GetRolesAsync(user);
+            userRoles[user.Id] = roles.ToList();
+        }
+        
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        if (utilizadores == null) return;
+        
+        utilizadoresFiltrados = utilizadores
+            .Where(u => string.IsNullOrEmpty(estadoFilter) || u.Estado == estadoFilter)
+            .Where(u => string.IsNullOrEmpty(roleFilter) || userRoles[u.Id].Contains(roleFilter))
+            .ToList();
+    }
+
+    private void OnRoleFilter(ChangeEventArgs e)
+    {
+        roleFilter = e.Value?.ToString();
+        ApplyFilters();
+    }
+
+    private void OnEstadoFilter(ChangeEventArgs e)
+    {
+        estadoFilter = e.Value?.ToString();
+        ApplyFilters();
+    }
+
+    private void ShowDetalhes(ApplicationUser user)
+    {
+        selectedUser = user;
+    }
+
+    private void CloseDetalhes()
+    {
+        selectedUser = null;
+    }
+
+    private async Task UpdateEstado(ApplicationUser user, string novoEstado)
+    {
+        user.Estado = novoEstado;
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private string GetEstadoBadgeClass(string estado) => estado switch
+    {
+        "Activo" => "badge-success",
+        "Pendente" => "badge-warning",
+        "Inactivo" => "badge-danger",
+        _ => ""
+    };
+}

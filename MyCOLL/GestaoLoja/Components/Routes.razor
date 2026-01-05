@@ -1,0 +1,16 @@
+@using Microsoft.AspNetCore.Components.Web
+
+<Router AppAssembly="@typeof(Routes).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(Layout.MainLayout)" />
+        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
+    </Found>
+    <NotFound>
+        <PageTitle>Não Encontrado</PageTitle>
+        <LayoutView Layout="@typeof(Layout.MainLayout)">
+            <div class="alert alert-warning">
+                <p role="alert">Página não encontrada.</p>
+            </div>
+        </LayoutView>
+    </NotFound>
+</Router>

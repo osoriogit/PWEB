@@ -1,0 +1,55 @@
+@using Microsoft.AspNetCore.Components.Web
+
+<div class="product-card" @onclick="OnClick">
+    <div style="position: relative;">
+        @if (!string.IsNullOrEmpty(Produto.ImagemUrl))
+        {
+            <img src="@Produto.ImagemUrl" alt="@Produto.Nome" class="product-image" />
+        }
+        else
+        {
+            <img src="https://via.placeholder.com/250x200?text=Sem+Imagem" alt="@Produto.Nome" class="product-image" />
+        }
+        
+        @if (Produto.Condicao == "Novo")
+        {
+            <span class="product-badge badge-new">Novo</span>
+        }
+        else
+        {
+            <span class="product-badge badge-used">Usado</span>
+        }
+        
+        @if (Produto.ModoDisponibilizacao == "Listagem")
+        {
+            <span class="product-badge badge-listing" style="top: 40px;">Só Listagem</span>
+        }
+    </div>
+    
+    <div class="product-info">
+        <h4 class="product-name">@Produto.Nome</h4>
+        <p class="product-category">@Produto.CategoriaNome</p>
+        @if (!string.IsNullOrEmpty(Produto.PaisNome))
+        {
+            <p class="product-category">@Produto.PaisNome</p>
+        }
+        
+        @if (Produto.ModoDisponibilizacao == "Venda")
+        {
+            <p class="product-price">@Produto.PrecoFinal.ToString("C")</p>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public required ProdutoDTO Produto { get; set; }
+
+    [Parameter]
+    public EventCallback OnCardClick { get; set; }
+
+    private async Task OnClick()
+    {
+        await OnCardClick.InvokeAsync();
+    }
+}

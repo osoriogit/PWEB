@@ -1,0 +1,162 @@
+@page "/produtos"
+@using Microsoft.EntityFrameworkCore
+@inject ApplicationDbContext DbContext
+
+<PageTitle>Produtos - Gestão MyCOLL</PageTitle>
+
+<h1>Gestão de Produtos</h1>
+
+<div style="margin-bottom: 1rem;">
+    <a href="/produtos/novo" class="btn btn-primary">+ Novo Produto</a>
+</div>
+
+@if (produtos == null)
+{
+    <p>A carregar...</p>
+}
+else if (produtos.Count == 0)
+{
+    <p>Nenhum produto encontrado.</p>
+}
+else
+{
+    <div style="margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        <select class="form-control" style="width: auto;" @onchange="OnEstadoFilter">
+            <option value="">Todos os Estados</option>
+            <option value="Pendente">Pendente</option>
+            <option value="Activo">Activo</option>
+            <option value="Inactivo">Inactivo</option>
+        </select>
+        
+        <select class="form-control" style="width: auto;" @onchange="OnCategoriaFilter">
+            <option value="">Todas as Categorias</option>
+            @foreach (var cat in categorias)
+            {
+                <option value="@cat.Id">@cat.Nome</option>
+            }
+        </select>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Categoria</th>
+                <th>Fornecedor</th>
+                <th>Preço Base</th>
+                <th>Preço Final</th>
+                <th>Stock</th>
+                <th>Estado</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var produto in produtosFiltrados)
+            {
+                <tr>
+                    <td>@produto.Id</td>
+                    <td>@produto.Nome</td>
+                    <td>@produto.Categoria?.Nome</td>
+                    <td>@(produto.Fornecedor?.NomeEmpresa ?? produto.Fornecedor?.Nome)</td>
+                    <td>@produto.PrecoBase.ToString("C")</td>
+                    <td>@produto.PrecoFinal.ToString("C")</td>
+                    <td>@produto.Stock</td>
+                    <td>
+                        <span class="badge @GetEstadoBadgeClass(produto.Estado)">@produto.Estado</span>
+                    </td>
+                    <td>
+                        <a href="/produtos/editar/@produto.Id" class="btn btn-sm btn-primary">Editar</a>
+                        @if (produto.Estado == "Pendente")
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => AtivarProduto(produto)">Ativar</button>
+                        }
+                        else if (produto.Estado == "Activo")
+                        {
+                            <button class="btn btn-sm btn-warning" @onclick="() => DesativarProduto(produto)">Desativar</button>
+                        }
+                        else
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => AtivarProduto(produto)">Ativar</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Produto>? produtos;
+    private List<Produto> produtosFiltrados = new();
+    private List<Categoria> categorias = new();
+    private string? estadoFilter;
+    private int? categoriaFilter;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        produtos = await DbContext.Produtos
+            .Include(p => p.Categoria)
+            .Include(p => p.Fornecedor)
+            .OrderByDescending(p => p.DataCriacao)
+            .ToListAsync();
+        
+        categorias = await DbContext.Categorias.Where(c => c.Activo).ToListAsync();
+        
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        if (produtos == null) return;
+        
+        produtosFiltrados = produtos.AsQueryable()
+            .Where(p => string.IsNullOrEmpty(estadoFilter) || p.Estado == estadoFilter)
+            .Where(p => !categoriaFilter.HasValue || p.CategoriaId == categoriaFilter)
+            .ToList();
+    }
+
+    private void OnEstadoFilter(ChangeEventArgs e)
+    {
+        estadoFilter = e.Value?.ToString();
+        ApplyFilters();
+    }
+
+    private void OnCategoriaFilter(ChangeEventArgs e)
+    {
+        categoriaFilter = string.IsNullOrEmpty(e.Value?.ToString()) ? null : int.Parse(e.Value.ToString()!);
+        ApplyFilters();
+    }
+
+    private async Task AtivarProduto(Produto produto)
+    {
+        produto.Estado = "Activo";
+        produto.DataActivacao = DateTime.UtcNow;
+        if (produto.PercentagemLucro == 0)
+        {
+            produto.PercentagemLucro = 10; // Default 10%
+        }
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private async Task DesativarProduto(Produto produto)
+    {
+        produto.Estado = "Inactivo";
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private string GetEstadoBadgeClass(string estado) => estado switch
+    {
+        "Activo" => "badge-success",
+        "Pendente" => "badge-warning",
+        "Inactivo" => "badge-danger",
+        _ => ""
+    };
+}

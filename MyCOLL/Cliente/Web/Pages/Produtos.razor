@@ -1,0 +1,168 @@
+@page "/produtos"
+@inject IProdutoService ProdutoService
+@inject ICategoriaService CategoriaService
+@inject IPaisService PaisService
+@inject ITemaService TemaService
+@inject NavigationManager Navigation
+
+<PageTitle>Produtos - MyCOLL</PageTitle>
+
+<h1>Produtos</h1>
+
+@if (isLoading)
+{
+    <Loading />
+}
+else
+{
+    <div class="filters-container">
+        <div class="filter-group">
+            <label class="form-label">Categoria:</label>
+            <select class="form-control" @onchange="OnCategoriaChange">
+                <option value="">Todas</option>
+                @foreach (var cat in categorias)
+                {
+                    <option value="@cat.Id" selected="@(selectedCategoriaId == cat.Id)">@cat.Nome</option>
+                }
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label class="form-label">País:</label>
+            <select class="form-control" @onchange="OnPaisChange">
+                <option value="">Todos</option>
+                @foreach (var pais in paises)
+                {
+                    <option value="@pais.Id" selected="@(selectedPaisId == pais.Id)">@pais.Nome</option>
+                }
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label class="form-label">Tema:</label>
+            <select class="form-control" @onchange="OnTemaChange">
+                <option value="">Todos</option>
+                @foreach (var tema in temas)
+                {
+                    <option value="@tema.Id" selected="@(selectedTemaId == tema.Id)">@tema.Nome</option>
+                }
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label class="form-label">Tipo:</label>
+            <select class="form-control" @onchange="OnTipoChange">
+                <option value="">Todos</option>
+                <option value="Coleccionavel">Colecionáveis</option>
+                <option value="Complemento">Complementos</option>
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label class="form-label">Disponibilização:</label>
+            <select class="form-control" @onchange="OnModoChange">
+                <option value="">Todos</option>
+                <option value="Venda">À Venda</option>
+                <option value="Listagem">Só Listagem</option>
+            </select>
+        </div>
+    </div>
+
+    <ProductGrid Produtos="produtos" OnProdutoSelected="NavigateToProduto" />
+}
+
+<style>
+    .filters-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        padding: 1rem;
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+    }
+    
+    .filter-group {
+        flex: 1;
+        min-width: 150px;
+    }
+    
+    .filter-group select {
+        width: 100%;
+    }
+</style>
+
+@code {
+    private bool isLoading = true;
+    private List<ProdutoDTO> produtos = new();
+    private List<CategoriaDTO> categorias = new();
+    private List<PaisDTO> paises = new();
+    private List<TemaDTO> temas = new();
+
+    private int? selectedCategoriaId;
+    private int? selectedPaisId;
+    private int? selectedTemaId;
+    private string? selectedTipo;
+    private string? selectedModo;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadFiltersAsync();
+        await LoadProdutosAsync();
+        isLoading = false;
+    }
+
+    private async Task LoadFiltersAsync()
+    {
+        categorias = await CategoriaService.GetCategoriasAsync();
+        paises = await PaisService.GetPaisesAsync();
+        temas = await TemaService.GetTemasAsync();
+    }
+
+    private async Task LoadProdutosAsync()
+    {
+        produtos = await ProdutoService.GetProdutosAsync(
+            categoriaId: selectedCategoriaId,
+            paisId: selectedPaisId,
+            temaId: selectedTemaId,
+            tipo: selectedTipo,
+            modoDisponibilizacao: selectedModo
+        );
+    }
+
+    private async Task OnCategoriaChange(ChangeEventArgs e)
+    {
+        selectedCategoriaId = string.IsNullOrEmpty(e.Value?.ToString()) ? null : int.Parse(e.Value.ToString()!);
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnPaisChange(ChangeEventArgs e)
+    {
+        selectedPaisId = string.IsNullOrEmpty(e.Value?.ToString()) ? null : int.Parse(e.Value.ToString()!);
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnTemaChange(ChangeEventArgs e)
+    {
+        selectedTemaId = string.IsNullOrEmpty(e.Value?.ToString()) ? null : int.Parse(e.Value.ToString()!);
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnTipoChange(ChangeEventArgs e)
+    {
+        selectedTipo = string.IsNullOrEmpty(e.Value?.ToString()) ? null : e.Value.ToString();
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnModoChange(ChangeEventArgs e)
+    {
+        selectedModo = string.IsNullOrEmpty(e.Value?.ToString()) ? null : e.Value.ToString();
+        await LoadProdutosAsync();
+    }
+
+    private void NavigateToProduto(int id)
+    {
+        Navigation.NavigateTo($"/produto/{id}");
+    }
+}

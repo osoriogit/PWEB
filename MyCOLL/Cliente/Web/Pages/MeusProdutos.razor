@@ -1,0 +1,508 @@
+@page "/meus-produtos"
+@inject IAuthService AuthService
+@inject IProdutoService ProdutoService
+@inject ICategoriaService CategoriaService
+@inject IPaisService PaisService
+@inject ITemaService TemaService
+@inject NavigationManager Navigation
+
+<PageTitle>Meus Produtos - MyCOLL</PageTitle>
+
+<h1>Meus Produtos</h1>
+
+@if (!isAuthenticated)
+{
+    <div class="alert alert-warning">
+        Precisa de estar autenticado como fornecedor para aceder a esta página.
+        <a href="/login">Entrar</a>
+    </div>
+}
+else if (!isFornecedor)
+{
+    <div class="alert alert-danger">
+        Esta página é apenas para fornecedores.
+    </div>
+}
+else
+{
+    <div class="page-actions">
+        <button class="btn btn-primary" @onclick="ShowAddModal">+ Novo Produto</button>
+    </div>
+
+    @if (isLoading)
+    {
+        <Loading />
+    }
+    else if (produtos.Count == 0)
+    {
+        <div class="empty-state">
+            <p>Ainda não tem produtos registados.</p>
+            <button class="btn btn-primary" @onclick="ShowAddModal">Adicionar Primeiro Produto</button>
+        </div>
+    }
+    else
+    {
+        <div class="filters">
+            <select class="form-control" @onchange="OnEstadoFilter">
+                <option value="">Todos os Estados</option>
+                <option value="Pendente">Pendente</option>
+                <option value="Activo">Activo</option>
+                <option value="Inactivo">Inactivo</option>
+            </select>
+        </div>
+
+        <div class="products-table">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Imagem</th>
+                        <th>Nome</th>
+                        <th>Categoria</th>
+                        <th>Preço Base</th>
+                        <th>Stock</th>
+                        <th>Estado</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var produto in produtosFiltrados)
+                    {
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(produto.ImagemUrl))
+                                {
+                                    <img src="@produto.ImagemUrl" alt="@produto.Nome" class="product-thumb" />
+                                }
+                                else
+                                {
+                                    <div class="product-thumb-placeholder">??</div>
+                                }
+                            </td>
+                            <td>@produto.Nome</td>
+                            <td>@produto.CategoriaNome</td>
+                            <td>@produto.PrecoBase.ToString("C")</td>
+                            <td>@produto.Stock</td>
+                            <td>
+                                <span class="status-badge status-@produto.Estado.ToLower()">@produto.Estado</span>
+                            </td>
+                            <td>
+                                <button class="btn btn-sm btn-primary" @onclick="() => EditProduto(produto)">Editar</button>
+                                <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(produto)">Eliminar</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+}
+
+@if (showModal)
+{
+    <div class="modal-backdrop" @onclick="CloseModal">
+        <div class="modal modal-lg" @onclick:stopPropagation="true">
+            <div class="modal-header">
+                <h3 class="modal-title">@(isEditing ? "Editar Produto" : "Novo Produto")</h3>
+                <button class="modal-close" @onclick="CloseModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                @if (!string.IsNullOrEmpty(errorMessage))
+                {
+                    <div class="alert alert-danger">@errorMessage</div>
+                }
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Nome *</label>
+                        <input type="text" class="form-control" @bind="currentProduto.Nome" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Categoria *</label>
+                        <select class="form-control" @bind="currentProduto.CategoriaId">
+                            <option value="0">Selecione...</option>
+                            @foreach (var cat in categorias)
+                            {
+                                <option value="@cat.Id">@cat.Nome</option>
+                            }
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Descrição</label>
+                    <textarea class="form-control" @bind="currentProduto.Descricao" rows="3"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Tipo</label>
+                        <select class="form-control" @bind="currentProduto.Tipo">
+                            <option value="Coleccionavel">Colecionável</option>
+                            <option value="Complemento">Complemento</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Disponibilização</label>
+                        <select class="form-control" @bind="currentProduto.ModoDisponibilizacao">
+                            <option value="Venda">Venda</option>
+                            <option value="Listagem">Só Listagem</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Condição</label>
+                        <select class="form-control" @bind="currentProduto.Condicao">
+                            <option value="Novo">Novo</option>
+                            <option value="Usado">Usado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">País</label>
+                        <select class="form-control" @bind="currentProduto.PaisId">
+                            <option value="">Nenhum</option>
+                            @foreach (var pais in paises)
+                            {
+                                <option value="@pais.Id">@pais.Nome</option>
+                            }
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Tema</label>
+                        <select class="form-control" @bind="currentProduto.TemaId">
+                            <option value="">Nenhum</option>
+                            @foreach (var tema in temas)
+                            {
+                                <option value="@tema.Id">@tema.Nome</option>
+                            }
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Ano</label>
+                        <input type="number" class="form-control" @bind="currentProduto.Ano" />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Preço Base (€) *</label>
+                        <input type="number" step="0.01" class="form-control" @bind="currentProduto.PrecoBase" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Stock *</label>
+                        <input type="number" class="form-control" @bind="currentProduto.Stock" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">URL da Imagem</label>
+                    <input type="text" class="form-control" @bind="currentProduto.ImagemUrl" />
+                    @if (!string.IsNullOrEmpty(currentProduto.ImagemUrl))
+                    {
+                        <img src="@currentProduto.ImagemUrl" alt="Preview" class="image-preview" />
+                    }
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" @onclick="CloseModal">Cancelar</button>
+                <button class="btn btn-primary" @onclick="SaveProduto" disabled="@isSaving">
+                    @if (isSaving)
+                    {
+                        <span>A guardar...</span>
+                    }
+                    else
+                    {
+                        <span>Guardar</span>
+                    }
+                </button>
+            </div>
+        </div>
+    </div>
+}
+
+@if (showDeleteConfirm)
+{
+    <div class="modal-backdrop">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Confirmar Eliminação</h3>
+            </div>
+            <div class="modal-body">
+                <p>Tem a certeza que pretende eliminar o produto "<strong>@produtoToDelete?.Nome</strong>"?</p>
+                <p class="text-danger">Esta ação não pode ser revertida.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" @onclick="CancelDelete">Cancelar</button>
+                <button class="btn btn-danger" @onclick="DeleteProduto">Eliminar</button>
+            </div>
+        </div>
+    </div>
+}
+
+<style>
+    .page-actions {
+        margin-bottom: 1.5rem;
+    }
+
+    .filters {
+        margin-bottom: 1rem;
+        display: flex;
+        gap: 1rem;
+    }
+
+    .filters select {
+        width: auto;
+        min-width: 200px;
+    }
+
+    .products-table {
+        background: white;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+    }
+
+    .product-thumb {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    .product-thumb-placeholder {
+        width: 50px;
+        height: 50px;
+        background: #f0f0f0;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+    }
+
+    .empty-state {
+        text-align: center;
+        padding: 3rem;
+        background: white;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+    }
+
+    .modal-lg {
+        max-width: 800px;
+    }
+
+    .form-row {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .form-row .form-group {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .image-preview {
+        max-width: 200px;
+        margin-top: 0.5rem;
+        border-radius: 4px;
+    }
+
+    .text-danger {
+        color: var(--danger-color);
+    }
+
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.85rem;
+    }
+</style>
+
+@code {
+    private bool isAuthenticated = false;
+    private bool isFornecedor = false;
+    private bool isLoading = true;
+    private bool showModal = false;
+    private bool isEditing = false;
+    private bool isSaving = false;
+    private bool showDeleteConfirm = false;
+    private string? errorMessage;
+    private string? estadoFilter;
+
+    private UserDTO? user;
+    private List<ProdutoDTO> produtos = new();
+    private List<ProdutoDTO> produtosFiltrados = new();
+    private List<CategoriaDTO> categorias = new();
+    private List<PaisDTO> paises = new();
+    private List<TemaDTO> temas = new();
+
+    private ProdutoCreateDTO currentProduto = new();
+    private ProdutoDTO? produtoToDelete;
+    private int? editingProdutoId;
+
+    protected override async Task OnInitializedAsync()
+    {
+        isAuthenticated = await AuthService.IsAuthenticatedAsync();
+        
+        if (isAuthenticated)
+        {
+            user = await AuthService.GetCurrentUserAsync();
+            isFornecedor = user?.Roles.Contains("Fornecedor") ?? false;
+            
+            if (isFornecedor)
+            {
+                await LoadData();
+            }
+        }
+        
+        isLoading = false;
+    }
+
+    private async Task LoadData()
+    {
+        produtos = await ProdutoService.GetMeusProdutosAsync();
+        categorias = await CategoriaService.GetCategoriasAsync();
+        paises = await PaisService.GetPaisesAsync();
+        temas = await TemaService.GetTemasAsync();
+        
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        produtosFiltrados = string.IsNullOrEmpty(estadoFilter)
+            ? produtos.ToList()
+            : produtos.Where(p => p.Estado == estadoFilter).ToList();
+    }
+
+    private void OnEstadoFilter(ChangeEventArgs e)
+    {
+        estadoFilter = e.Value?.ToString();
+        ApplyFilters();
+    }
+
+    private void ShowAddModal()
+    {
+        currentProduto = new ProdutoCreateDTO
+        {
+            Tipo = "Coleccionavel",
+            ModoDisponibilizacao = "Venda",
+            Condicao = "Novo",
+            Stock = 1
+        };
+        isEditing = false;
+        editingProdutoId = null;
+        errorMessage = null;
+        showModal = true;
+    }
+
+    private void EditProduto(ProdutoDTO produto)
+    {
+        currentProduto = new ProdutoCreateDTO
+        {
+            Nome = produto.Nome,
+            Descricao = produto.Descricao,
+            CategoriaId = produto.CategoriaId,
+            PaisId = produto.PaisId,
+            TemaId = produto.TemaId,
+            Tipo = produto.Tipo,
+            ModoDisponibilizacao = produto.ModoDisponibilizacao,
+            Condicao = produto.Condicao,
+            PrecoBase = produto.PrecoBase,
+            Stock = produto.Stock,
+            Ano = produto.Ano,
+            ImagemUrl = produto.ImagemUrl
+        };
+        isEditing = true;
+        editingProdutoId = produto.Id;
+        errorMessage = null;
+        showModal = true;
+    }
+
+    private void CloseModal()
+    {
+        showModal = false;
+        errorMessage = null;
+    }
+
+    private async Task SaveProduto()
+    {
+        errorMessage = null;
+        isSaving = true;
+
+        try
+        {
+            // Validações
+            if (string.IsNullOrWhiteSpace(currentProduto.Nome))
+            {
+                errorMessage = "O nome é obrigatório.";
+                isSaving = false;
+                return;
+            }
+
+            if (currentProduto.CategoriaId == 0)
+            {
+                errorMessage = "Selecione uma categoria.";
+                isSaving = false;
+                return;
+            }
+
+            if (currentProduto.ModoDisponibilizacao == "Venda" && currentProduto.PrecoBase <= 0)
+            {
+                errorMessage = "O preço base deve ser maior que zero.";
+                isSaving = false;
+                return;
+            }
+
+            if (isEditing && editingProdutoId.HasValue)
+            {
+                await ProdutoService.UpdateProdutoAsync(editingProdutoId.Value, currentProduto);
+            }
+            else
+            {
+                await ProdutoService.CreateProdutoAsync(currentProduto);
+            }
+
+            await LoadData();
+            CloseModal();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = "Erro ao guardar: " + ex.Message;
+        }
+
+        isSaving = false;
+    }
+
+    private void ConfirmDelete(ProdutoDTO produto)
+    {
+        produtoToDelete = produto;
+        showDeleteConfirm = true;
+    }
+
+    private void CancelDelete()
+    {
+        produtoToDelete = null;
+        showDeleteConfirm = false;
+    }
+
+    private async Task DeleteProduto()
+    {
+        if (produtoToDelete == null) return;
+
+        try
+        {
+            await ProdutoService.DeleteProdutoAsync(produtoToDelete.Id);
+            await LoadData();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = "Erro ao eliminar: " + ex.Message;
+        }
+
+        showDeleteConfirm = false;
+        produtoToDelete = null;
+    }
+}

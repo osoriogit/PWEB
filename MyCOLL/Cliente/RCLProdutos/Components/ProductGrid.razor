@@ -1,0 +1,28 @@
+@using Microsoft.AspNetCore.Components.Web
+
+<div class="products-grid">
+    @foreach (var produto in Produtos)
+    {
+        <ProductCard Produto="produto" OnCardClick="() => OnProdutoClick(produto.Id)" />
+    }
+</div>
+
+@if (Produtos.Count == 0)
+{
+    <div class="alert alert-info">
+        Nenhum produto encontrado.
+    </div>
+}
+
+@code {
+    [Parameter]
+    public List<ProdutoDTO> Produtos { get; set; } = new();
+
+    [Parameter]
+    public EventCallback<int> OnProdutoSelected { get; set; }
+
+    private async Task OnProdutoClick(int id)
+    {
+        await OnProdutoSelected.InvokeAsync(id);
+    }
+}

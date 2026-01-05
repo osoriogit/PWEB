@@ -1,0 +1,1462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2037013720\\Header.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\Routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1096625239\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\apirestfull\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\windows\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\windows\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\maccatalyst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\maccatalyst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\maccatalyst\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\maccatalyst\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\ios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\ios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\ios\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\ios\\appdelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\mainpage.xaml||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\mainpage.xaml||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\app.xaml||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\app.xaml||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\carrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\carrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\registar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\registar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcompras\\components\\cartview.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|solutionrelative:cliente\\rclcompras\\components\\cartview.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcompras\\services\\carrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|solutionrelative:cliente\\rclcompras\\services\\carrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcompras\\services\\icarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|solutionrelative:cliente\\rclcompras\\services\\icarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcompras\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5286A101-1629-C0E6-CA51-78D8696D9574}|Cliente\\RCLCompras\\RCLCompras.csproj|solutionrelative:cliente\\rclcompras\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclprodutos\\components\\productgrid.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|solutionrelative:cliente\\rclprodutos\\components\\productgrid.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclprodutos\\components\\featuredproduct.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|solutionrelative:cliente\\rclprodutos\\components\\featuredproduct.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclprodutos\\components\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|solutionrelative:cliente\\rclprodutos\\components\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclprodutos\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA4E7CBD-DF83-7D29-7AE4-19C2036EA5E2}|Cliente\\RCLProdutos\\RCLProdutos.csproj|solutionrelative:cliente\\rclprodutos\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\encomendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\encomendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\catalogoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\catalogoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\iencomendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\iencomendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\icatalogoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\icatalogoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclapi\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2F16ED5-5C3B-4C75-0B99-30D2A1C7FE86}|Cliente\\RCLAPI\\RCLAPI.csproj|solutionrelative:cliente\\rclapi\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\components\\loading.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\components\\loading.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\components\\categoryslider.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\components\\categoryslider.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\components\\footer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\components\\footer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\wwwroot\\css\\app.css||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\wwwroot\\css\\app.css||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\resources\\styles\\colors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\resources\\styles\\colors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\resources\\styles\\styles.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\resources\\styles\\styles.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\apirestfull\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\maui\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{94F16830-56DA-151B-44BD-521952915230}|Cliente\\MAUI\\MAUI.csproj|solutionrelative:cliente\\maui\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\apirestfull\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\produtos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\produtos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\produtodetalhe.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\produtodetalhe.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\categorias.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\categorias.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\checkout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\checkout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\perfil.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\perfil.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\produtos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\produtos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\categorias.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\categorias.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\encomendas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\encomendas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\utilizadores.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\utilizadores.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\produtonovo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\produtonovo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\produtoeditar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\produtoeditar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\paises.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\paises.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\temas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\temas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\147222953\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\gestaoloja\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E58959C-3C96-5032-F257-C1E9E48BEAC3}|GestaoLoja\\GestaoLoja.csproj|solutionrelative:gestaoloja\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\web\\pages\\meusprodutos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{130A26CA-0E3D-7660-D70E-F54794DED84A}|Cliente\\Web\\Web.csproj|solutionrelative:cliente\\web\\pages\\meusprodutos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\apirestfull\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{643CC106-8961-2324-CB93-0A1F0E2BA09B}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|c:\\users\\tomas\\onedrive\\ambiente de trabalho\\lastmi\\mycoll\\cliente\\rclcomum\\components\\header.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D447DD48-681C-CC2A-8DB5-DA577F266B5D}|Cliente\\RCLComum\\RCLComum.csproj|solutionrelative:cliente\\rclcomum\\components\\header.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Header.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Header.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\Components\\Header.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Header.razor",
+              "RelativeToolTip": "Cliente\\RCLComum\\Components\\Header.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:47:13.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Header.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2037013720\\Header.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2037013720\\Header.razor",
+              "ToolTip": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2037013720\\Header.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2037013720\\Header.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:47:00.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "APIRestFull\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:46:49.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "MeusProdutos.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\MeusProdutos.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\MeusProdutos.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\MeusProdutos.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\MeusProdutos.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:45:29.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\App.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\App.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\App.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:37:07.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\App.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\App.razor",
+              "ToolTip": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\App.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:36:59.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Routes.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:36:53.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\Routes.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\Routes.razor",
+              "ToolTip": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\Routes.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1826486755\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:36:46.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:32:32.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\147222953\\Home.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\147222953\\Home.razor",
+              "ToolTip": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\147222953\\Home.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\147222953\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:31:44.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:31:34.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1096625239\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1096625239\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\tomas\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1096625239\\NavMenu.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1096625239\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:31:18.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Temas.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Temas.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Temas.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Temas.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Temas.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:30:50.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Paises.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Paises.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Paises.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Paises.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Paises.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:30:28.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ProdutoEditar.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\ProdutoEditar.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\ProdutoEditar.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\ProdutoEditar.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\ProdutoEditar.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:30:03.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ProdutoNovo.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\ProdutoNovo.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\ProdutoNovo.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\ProdutoNovo.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\ProdutoNovo.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:29:12.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GestaoLoja\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GestaoLoja\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T17:02:40.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Produtos.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Produtos.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Produtos.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Produtos.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Produtos.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:13:07.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Categorias.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Categorias.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Categorias.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Categorias.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Categorias.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:13:29.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Encomendas.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Encomendas.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Encomendas.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Encomendas.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Encomendas.razor",
+              "ViewState": "AgIAADkAAAAAAAAAAIBJwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:14:04.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Utilizadores.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Utilizadores.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Pages\\Utilizadores.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Pages\\Utilizadores.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Pages\\Utilizadores.razor",
+              "ViewState": "AgIAALgAAAAAAAAAAIBJwMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:14:34.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Produtos.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Produtos.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Produtos.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Produtos.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Produtos.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:07:53.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ProdutoDetalhe.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\ProdutoDetalhe.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\ProdutoDetalhe.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\ProdutoDetalhe.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\ProdutoDetalhe.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:08:30.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Categorias.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Categorias.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Categorias.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Categorias.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Categorias.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:08:45.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Checkout.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Checkout.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Checkout.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Checkout.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Checkout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:09:22.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Perfil.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Perfil.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Perfil.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Perfil.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Perfil.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:10:01.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Cliente\\Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAABBwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T17:02:23.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "APIRestFull\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Properties\\launchSettings.json",
+              "RelativeToolTip": "APIRestFull\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAIBJwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T17:02:12.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Cliente\\MAUI\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T17:01:46.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "Cliente\\MAUI\\Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T16:47:47.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MAUI",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MAUI.csproj",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\MAUI.csproj",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MAUI.csproj",
+              "RelativeToolTip": "Cliente\\MAUI\\MAUI.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T16:45:06.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Styles.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Resources\\Styles\\Styles.xaml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Resources\\Styles\\Styles.xaml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Resources\\Styles\\Styles.xaml",
+              "RelativeToolTip": "Cliente\\MAUI\\Resources\\Styles\\Styles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T16:48:21.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\DataSeeder.cs",
+              "RelativeToolTip": "APIRestFull\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:51:14.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Web.csproj",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Web.csproj",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Web.csproj",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Web.csproj",
+              "RelativeToolTip": "Cliente\\Web\\Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T16:33:40.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Program.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Program.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\APIRestFull\\Program.cs",
+              "RelativeToolTip": "APIRestFull\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAowH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:23:46.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDelegate.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\MacCatalyst\\AppDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:44.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\MacCatalyst\\Program.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\MacCatalyst\\Program.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\MacCatalyst\\Program.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\MacCatalyst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:51.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:57.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Windows\\App.xaml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\Windows\\App.xaml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Windows\\App.xaml",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\Windows\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T16:36:03.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "GestaoLoja\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:33:56.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\iOS\\Program.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\iOS\\Program.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\iOS\\Program.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\iOS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:29.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDelegate.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\iOS\\AppDelegate.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\iOS\\AppDelegate.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\iOS\\AppDelegate.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\iOS\\AppDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:22.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:08.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:35:01.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "Cliente\\MAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-05T16:34:54.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "GestaoLoja\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "GestaoLoja\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAEMBAAAAAAAAAIBJwEYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-05T16:34:46.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\_Imports.razor",
+              "RelativeDocumentMoniker": "GestaoLoja\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\GestaoLoja\\_Imports.razor",
+              "RelativeToolTip": "GestaoLoja\\_Imports.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:34:23.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MainPage.xaml",
+              "RelativeToolTip": "Cliente\\MAUI\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T16:22:22.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\MAUI\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:22:30.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\Components\\Routes.razor",
+              "RelativeToolTip": "Cliente\\MAUI\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:22:38.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\RCLComum\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:14:51.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\wwwroot\\index.html",
+              "RelativeToolTip": "Cliente\\MAUI\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-05T16:23:15.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MainPage.xaml.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:22:15.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\App.xaml",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\App.xaml",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\App.xaml",
+              "RelativeToolTip": "Cliente\\MAUI\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T16:22:09.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\App.xaml.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:22:01.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Cliente\\MAUI\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\MAUI\\MauiProgram.cs",
+              "RelativeToolTip": "Cliente\\MAUI\\MauiProgram.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIBJwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:21:54.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\wwwroot\\appsettings.json",
+              "RelativeDocumentMoniker": "Cliente\\Web\\wwwroot\\appsettings.json",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\wwwroot\\appsettings.json",
+              "RelativeToolTip": "Cliente\\Web\\wwwroot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T16:21:22.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Cliente\\Web\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\wwwroot\\index.html",
+              "RelativeToolTip": "Cliente\\Web\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-05T16:21:17.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Carrinho.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Carrinho.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Carrinho.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Carrinho.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Carrinho.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:21:10.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Registar.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Registar.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Registar.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Registar.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Registar.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:20:56.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Login.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:20:37.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Pages\\Index.razor",
+              "RelativeToolTip": "Cliente\\Web\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:20:24.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Cliente\\Web\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAADoAAAAAAAAAAABRwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:20:06.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\App.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\App.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\App.razor",
+              "RelativeToolTip": "Cliente\\Web\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:19:57.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\Web\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\Web\\_Imports.razor",
+              "ViewState": "AgIAAAUAAAAAAAAAAABBwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:19:51.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Program.cs",
+              "RelativeDocumentMoniker": "Cliente\\Web\\Program.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\Web\\Program.cs",
+              "RelativeToolTip": "Cliente\\Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:19:45.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CartView.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Components\\CartView.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLCompras\\Components\\CartView.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Components\\CartView.razor",
+              "RelativeToolTip": "Cliente\\RCLCompras\\Components\\CartView.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:19:25.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CarrinhoService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Services\\CarrinhoService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLCompras\\Services\\CarrinhoService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Services\\CarrinhoService.cs",
+              "RelativeToolTip": "Cliente\\RCLCompras\\Services\\CarrinhoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:19:11.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICarrinhoService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Services\\ICarrinhoService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLCompras\\Services\\ICarrinhoService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\Services\\ICarrinhoService.cs",
+              "RelativeToolTip": "Cliente\\RCLCompras\\Services\\ICarrinhoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:18:58.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLCompras\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLCompras\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\RCLCompras\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:18:51.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductGrid.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\ProductGrid.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLProdutos\\Components\\ProductGrid.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\ProductGrid.razor",
+              "RelativeToolTip": "Cliente\\RCLProdutos\\Components\\ProductGrid.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:18:38.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FeaturedProduct.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\FeaturedProduct.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLProdutos\\Components\\FeaturedProduct.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\FeaturedProduct.razor",
+              "RelativeToolTip": "Cliente\\RCLProdutos\\Components\\FeaturedProduct.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:18:31.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductCard.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\ProductCard.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLProdutos\\Components\\ProductCard.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\Components\\ProductCard.razor",
+              "RelativeToolTip": "Cliente\\RCLProdutos\\Components\\ProductCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:18:22.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLProdutos\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLProdutos\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\RCLProdutos\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:18:10.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EncomendaService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\EncomendaService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\EncomendaService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\EncomendaService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\EncomendaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:17:57.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CatalogoServices.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\CatalogoServices.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\CatalogoServices.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\CatalogoServices.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\CatalogoServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:17:47.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAIBQwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:17:34.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:17:17.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IEncomendaService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IEncomendaService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\IEncomendaService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IEncomendaService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\IEncomendaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:17:05.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ICatalogoServices.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\ICatalogoServices.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\ICatalogoServices.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\ICatalogoServices.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\ICatalogoServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:16:58.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IProdutoService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\IProdutoService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IProdutoService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\IProdutoService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAEBUwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:16:52.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Cliente\\RCLAPI\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:16:45.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\_Imports.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLAPI\\_Imports.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLAPI\\_Imports.razor",
+              "RelativeToolTip": "Cliente\\RCLAPI\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:16:39.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Loading.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Loading.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\Components\\Loading.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Loading.razor",
+              "RelativeToolTip": "Cliente\\RCLComum\\Components\\Loading.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:16:26.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CategorySlider.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\CategorySlider.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\Components\\CategorySlider.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\CategorySlider.razor",
+              "RelativeToolTip": "Cliente\\RCLComum\\Components\\CategorySlider.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:16:20.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Footer.razor",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Footer.razor",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\Components\\Footer.razor",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\Components\\Footer.razor",
+              "RelativeToolTip": "Cliente\\RCLComum\\Components\\Footer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T16:16:12.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "Cliente\\RCLComum\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Users\\tomas\\OneDrive\\Ambiente de Trabalho\\LastMi\\MyCOLL\\Cliente\\RCLComum\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "Cliente\\RCLComum\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-05T16:15:56.258Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

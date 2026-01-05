@@ -1,0 +1,62 @@
+﻿@inherits LayoutComponentBase
+@inject IAuthService AuthService
+@inject ICarrinhoService CarrinhoService
+@inject NavigationManager Navigation
+
+<div class="app-container">
+    <Header IsAuthenticated="@isAuthenticated" 
+            UserName="@userName" 
+            CartItemCount="@cartItemCount"
+            IsFornecedor="@isFornecedor"
+            OnLogout="HandleLogout" />
+    
+    <main class="main-content">
+        @Body
+    </main>
+    
+    <Footer />
+</div>
+
+@code {
+    private bool isAuthenticated;
+    private string? userName;
+    private int cartItemCount;
+    private bool isFornecedor;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await UpdateAuthState();
+        await UpdateCartCount();
+        
+        CarrinhoService.OnChange += async () =>
+        {
+            await UpdateCartCount();
+            await InvokeAsync(StateHasChanged);
+        };
+    }
+
+    private async Task UpdateAuthState()
+    {
+        isAuthenticated = await AuthService.IsAuthenticatedAsync();
+        if (isAuthenticated)
+        {
+            var user = await AuthService.GetCurrentUserAsync();
+            userName = user?.Nome ?? user?.Email;
+            isFornecedor = user?.Roles.Contains("Fornecedor") ?? false;
+        }
+    }
+
+    private async Task UpdateCartCount()
+    {
+        cartItemCount = await CarrinhoService.GetItemCountAsync();
+    }
+
+    private async Task HandleLogout()
+    {
+        await AuthService.LogoutAsync();
+        isAuthenticated = false;
+        userName = null;
+        isFornecedor = false;
+        Navigation.NavigateTo("/");
+    }
+}

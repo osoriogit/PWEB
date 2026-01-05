@@ -1,0 +1,95 @@
+@page "/categorias"
+@inject ICategoriaService CategoriaService
+@inject NavigationManager Navigation
+
+<PageTitle>Categorias - MyCOLL</PageTitle>
+
+<h1>Categorias</h1>
+
+@if (isLoading)
+{
+    <Loading />
+}
+else
+{
+    <div class="categories-grid">
+        @foreach (var categoria in categorias)
+        {
+            <div class="category-card" @onclick="() => NavigateToCategoria(categoria.Id)">
+                @if (!string.IsNullOrEmpty(categoria.ImagemUrl))
+                {
+                    <img src="@categoria.ImagemUrl" alt="@categoria.Nome" />
+                }
+                else
+                {
+                    <img src="https://via.placeholder.com/200?text=@categoria.Nome" alt="@categoria.Nome" />
+                }
+                <div class="category-info">
+                    <h3>@categoria.Nome</h3>
+                    @if (!string.IsNullOrEmpty(categoria.Descricao))
+                    {
+                        <p>@categoria.Descricao</p>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+}
+
+<style>
+    .categories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .category-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        cursor: pointer;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    
+    .category-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    }
+    
+    .category-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+    
+    .category-info {
+        padding: 1rem;
+    }
+    
+    .category-info h3 {
+        margin-bottom: 0.5rem;
+        color: var(--primary-color);
+    }
+    
+    .category-info p {
+        color: var(--light-text);
+        font-size: 0.9rem;
+    }
+</style>
+
+@code {
+    private bool isLoading = true;
+    private List<CategoriaDTO> categorias = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        categorias = await CategoriaService.GetCategoriasAsync();
+        isLoading = false;
+    }
+
+    private void NavigateToCategoria(int id)
+    {
+        Navigation.NavigateTo($"/produtos?categoria={id}");
+    }
+}

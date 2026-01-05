@@ -1,0 +1,57 @@
+﻿@using Microsoft.AspNetCore.Components.Web
+
+<div class="header">
+    <a href="/" class="logo">My<span>COLL</span></a>
+    
+    <nav class="header-nav">
+        <a href="/">Início</a>
+        <a href="/produtos">Produtos</a>
+        <a href="/categorias">Categorias</a>
+    </nav>
+
+    <div class="header-icons">
+        @if (IsAuthenticated)
+        {
+            <a href="/carrinho" class="cart-icon">
+                ??
+                @if (CartItemCount > 0)
+                {
+                    <span class="cart-badge">@CartItemCount</span>
+                }
+            </a>
+            <a href="/perfil" class="btn btn-outline btn-sm">@UserName</a>
+            <button class="btn btn-sm btn-accent" @onclick="OnLogoutClick">Sair</button>
+        }
+        else
+        {
+            <a href="/carrinho" class="cart-icon">
+                ??
+                @if (CartItemCount > 0)
+                {
+                    <span class="cart-badge">@CartItemCount</span>
+                }
+            </a>
+            <a href="/login" class="btn btn-primary btn-sm">Entrar</a>
+            <a href="/registar" class="btn btn-outline btn-sm">Registar</a>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public bool IsAuthenticated { get; set; }
+
+    [Parameter]
+    public string? UserName { get; set; }
+
+    [Parameter]
+    public int CartItemCount { get; set; }
+
+    [Parameter]
+    public EventCallback OnLogout { get; set; }
+
+    private async Task OnLogoutClick()
+    {
+        await OnLogout.InvokeAsync();
+    }
+}

@@ -1,0 +1,43 @@
+@using Microsoft.AspNetCore.Components.Web
+
+@if (Produto != null)
+{
+    <div class="featured-product">
+        @if (!string.IsNullOrEmpty(Produto.ImagemUrl))
+        {
+            <img src="@Produto.ImagemUrl" alt="@Produto.Nome" />
+        }
+        else
+        {
+            <img src="https://via.placeholder.com/200?text=Destaque" alt="@Produto.Nome" />
+        }
+        
+        <div class="featured-info">
+            <span class="product-badge badge-new" style="position: static; margin-bottom: 0.5rem;">Destaque</span>
+            <h2>@Produto.Nome</h2>
+            <p>@Produto.Descricao</p>
+            @if (Produto.ModoDisponibilizacao == "Venda")
+            {
+                <div class="featured-price">@Produto.PrecoFinal.ToString("C")</div>
+                <button class="btn btn-accent" @onclick="OnVerDetalhes">Ver Detalhes</button>
+            }
+            else
+            {
+                <button class="btn btn-primary" @onclick="OnVerDetalhes">Ver Detalhes</button>
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public ProdutoDTO? Produto { get; set; }
+
+    [Parameter]
+    public EventCallback OnVerDetalhesClick { get; set; }
+
+    private async Task OnVerDetalhes()
+    {
+        await OnVerDetalhesClick.InvokeAsync();
+    }
+}

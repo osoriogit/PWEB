@@ -1,0 +1,21 @@
+﻿<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <title>@Title - MyCOLL Gestão</title>
+    <link href="css/app.css" rel="stylesheet" />
+    <link href="GestaoLoja.styles.css" rel="stylesheet" />
+    <HeadOutlet />
+</head>
+<body>
+    <Routes />
+    <script src="_framework/blazor.web.js"></script>
+</body>
+</html>
+
+@code {
+    [Parameter]
+    public string Title { get; set; } = "Gestão de Loja";
+}

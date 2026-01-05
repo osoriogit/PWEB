@@ -1,0 +1,84 @@
+@using Microsoft.AspNetCore.Components.Web
+
+<div class="cart-container">
+    <h2>Carrinho de Compras</h2>
+    
+    @if (Items.Count == 0)
+    {
+        <div class="alert alert-info">
+            O seu carrinho está vazio.
+        </div>
+    }
+    else
+    {
+        @foreach (var item in Items)
+        {
+            <div class="cart-item">
+                @if (!string.IsNullOrEmpty(item.ImagemUrl))
+                {
+                    <img src="@item.ImagemUrl" alt="@item.Nome" class="cart-item-image" />
+                }
+                else
+                {
+                    <img src="https://via.placeholder.com/80" alt="@item.Nome" class="cart-item-image" />
+                }
+                
+                <div class="cart-item-info">
+                    <div class="cart-item-name">@item.Nome</div>
+                    <div class="cart-item-price">@item.PrecoUnitario.ToString("C")</div>
+                </div>
+                
+                <div class="cart-quantity">
+                    <button @onclick="() => DecreaseQuantity(item.ProdutoId)">-</button>
+                    <span>@item.Quantidade</span>
+                    <button @onclick="() => IncreaseQuantity(item.ProdutoId)">+</button>
+                </div>
+                
+                <div style="font-weight: bold;">
+                    @item.Subtotal.ToString("C")
+                </div>
+                
+                <button class="btn btn-sm btn-accent" @onclick="() => RemoveItem(item.ProdutoId)">
+                    Remover
+                </button>
+            </div>
+        }
+        
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>@Total.ToString("C")</span>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter]
+    public List<CartItem> Items { get; set; } = new();
+
+    [Parameter]
+    public decimal Total { get; set; }
+
+    [Parameter]
+    public EventCallback<int> OnQuantityIncrease { get; set; }
+
+    [Parameter]
+    public EventCallback<int> OnQuantityDecrease { get; set; }
+
+    [Parameter]
+    public EventCallback<int> OnRemoveItem { get; set; }
+
+    private async Task IncreaseQuantity(int produtoId)
+    {
+        await OnQuantityIncrease.InvokeAsync(produtoId);
+    }
+
+    private async Task DecreaseQuantity(int produtoId)
+    {
+        await OnQuantityDecrease.InvokeAsync(produtoId);
+    }
+
+    private async Task RemoveItem(int produtoId)
+    {
+        await OnRemoveItem.InvokeAsync(produtoId);
+    }
+}

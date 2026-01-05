@@ -1,0 +1,235 @@
+@page "/checkout"
+@inject ICarrinhoService CarrinhoService
+@inject IEncomendaService EncomendaService
+@inject IAuthService AuthService
+@inject NavigationManager Navigation
+
+<PageTitle>Checkout - MyCOLL</PageTitle>
+
+<h1>Finalizar Compra</h1>
+
+@if (!isAuthenticated)
+{
+    <div class="alert alert-warning">
+        Precisa de estar autenticado para finalizar a compra.
+        <a href="/login">Entrar</a>
+    </div>
+}
+else if (cartItems.Count == 0)
+{
+    <div class="alert alert-info">
+        O seu carrinho está vazio.
+        <a href="/produtos">Ver Produtos</a>
+    </div>
+}
+else
+{
+    <div class="checkout-container">
+        <div class="checkout-form">
+            <h2>Dados de Entrega</h2>
+            
+            @if (!string.IsNullOrEmpty(errorMessage))
+            {
+                <div class="alert alert-danger">@errorMessage</div>
+            }
+            
+            <div class="form-group">
+                <label class="form-label">Morada</label>
+                <input type="text" class="form-control" @bind="encomenda.MoradaEntrega" />
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Código Postal</label>
+                    <input type="text" class="form-control" @bind="encomenda.CodigoPostalEntrega" />
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Cidade</label>
+                    <input type="text" class="form-control" @bind="encomenda.CidadeEntrega" />
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">País</label>
+                <input type="text" class="form-control" @bind="encomenda.PaisEntrega" />
+            </div>
+            
+            <h3>Método de Pagamento</h3>
+            <div class="form-group">
+                <select class="form-control" @bind="encomenda.MetodoPagamento">
+                    <option value="Multibanco">Multibanco</option>
+                    <option value="MBWay">MB Way</option>
+                    <option value="Transferencia">Transferência Bancária</option>
+                    <option value="CartaoCredito">Cartão de Crédito</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="checkout-summary">
+            <h2>Resumo da Encomenda</h2>
+            
+            @foreach (var item in cartItems)
+            {
+                <div class="summary-item">
+                    <span>@item.Nome x @item.Quantidade</span>
+                    <span>@item.Subtotal.ToString("C")</span>
+                </div>
+            }
+            
+            <div class="summary-total">
+                <span>Total:</span>
+                <span>@total.ToString("C")</span>
+            </div>
+            
+            <button class="btn btn-primary btn-block" @onclick="SubmitOrder" disabled="@isProcessing">
+                @if (isProcessing)
+                {
+                    <span>A processar...</span>
+                }
+                else
+                {
+                    <span>Confirmar Encomenda</span>
+                }
+            </button>
+        </div>
+    </div>
+}
+
+@if (orderSuccess)
+{
+    <div class="modal-backdrop">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Encomenda Confirmada!</h3>
+            </div>
+            <div class="modal-body">
+                <p>A sua encomenda foi registada com sucesso.</p>
+                <p>Número da encomenda: <strong>#@orderId</strong></p>
+                <p>Irá receber um email com os detalhes.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" @onclick="GoToHome">Voltar ao Início</button>
+            </div>
+        </div>
+    </div>
+}
+
+<style>
+    .checkout-container {
+        display: flex;
+        gap: 2rem;
+    }
+    
+    .checkout-form {
+        flex: 2;
+        background-color: var(--white);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+    }
+    
+    .checkout-summary {
+        flex: 1;
+        background-color: var(--white);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        height: fit-content;
+    }
+    
+    .form-row {
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .form-row .form-group {
+        flex: 1;
+    }
+    
+    .summary-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .summary-total {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem 0;
+        font-size: 1.25rem;
+        font-weight: bold;
+        border-top: 2px solid var(--primary-color);
+        margin-top: 1rem;
+    }
+    
+    @@media (max-width: 768px) {
+        .checkout-container {
+            flex-direction: column;
+        }
+    }
+</style>
+
+@code {
+    private bool isAuthenticated = false;
+    private List<CartItem> cartItems = new();
+    private decimal total = 0;
+    private EncomendaCreateDTO encomenda = new() { MetodoPagamento = "Multibanco" };
+    private bool isProcessing = false;
+    private bool orderSuccess = false;
+    private int orderId = 0;
+    private string? errorMessage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        isAuthenticated = await AuthService.IsAuthenticatedAsync();
+        
+        if (isAuthenticated)
+        {
+            var user = await AuthService.GetCurrentUserAsync();
+            if (user != null)
+            {
+                encomenda.MoradaEntrega = user.Morada;
+                encomenda.CodigoPostalEntrega = user.CodigoPostal;
+                encomenda.CidadeEntrega = user.Cidade;
+                encomenda.PaisEntrega = user.Pais;
+            }
+        }
+        
+        cartItems = await CarrinhoService.GetItemsAsync();
+        total = await CarrinhoService.GetTotalAsync();
+    }
+
+    private async Task SubmitOrder()
+    {
+        isProcessing = true;
+        errorMessage = null;
+
+        try
+        {
+            encomenda.Itens = cartItems.Select(i => new ItemEncomendaCreateDTO
+            {
+                ProdutoId = i.ProdutoId,
+                Quantidade = i.Quantidade
+            }).ToList();
+
+            var result = await EncomendaService.CreateEncomendaAsync(encomenda);
+            
+            orderId = result.Id;
+            orderSuccess = true;
+            await CarrinhoService.ClearAsync();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = "Erro ao processar encomenda: " + ex.Message;
+        }
+
+        isProcessing = false;
+    }
+
+    private void GoToHome()
+    {
+        Navigation.NavigateTo("/");
+    }
+}

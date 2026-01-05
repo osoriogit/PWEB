@@ -1,0 +1,83 @@
+@page "/carrinho"
+@inject ICarrinhoService CarrinhoService
+@inject IAuthService AuthService
+@inject NavigationManager Navigation
+
+<PageTitle>Carrinho - MyCOLL</PageTitle>
+
+<h1>Carrinho de Compras</h1>
+
+<CartView Items="cartItems" 
+          Total="total"
+          OnQuantityIncrease="IncreaseQuantity"
+          OnQuantityDecrease="DecreaseQuantity"
+          OnRemoveItem="RemoveItem" />
+
+@if (cartItems.Count > 0)
+{
+    <div style="margin-top: 1rem; display: flex; gap: 1rem; justify-content: flex-end;">
+        <button class="btn btn-secondary" @onclick="ClearCart">Limpar Carrinho</button>
+        <button class="btn btn-primary" @onclick="Checkout">Finalizar Compra</button>
+    </div>
+}
+
+@code {
+    private List<CartItem> cartItems = new();
+    private decimal total;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadCart();
+    }
+
+    private async Task LoadCart()
+    {
+        cartItems = await CarrinhoService.GetItemsAsync();
+        total = await CarrinhoService.GetTotalAsync();
+    }
+
+    private async Task IncreaseQuantity(int produtoId)
+    {
+        var item = cartItems.FirstOrDefault(i => i.ProdutoId == produtoId);
+        if (item != null)
+        {
+            await CarrinhoService.UpdateQuantidadeAsync(produtoId, item.Quantidade + 1);
+            await LoadCart();
+        }
+    }
+
+    private async Task DecreaseQuantity(int produtoId)
+    {
+        var item = cartItems.FirstOrDefault(i => i.ProdutoId == produtoId);
+        if (item != null)
+        {
+            await CarrinhoService.UpdateQuantidadeAsync(produtoId, item.Quantidade - 1);
+            await LoadCart();
+        }
+    }
+
+    private async Task RemoveItem(int produtoId)
+    {
+        await CarrinhoService.RemoveItemAsync(produtoId);
+        await LoadCart();
+    }
+
+    private async Task ClearCart()
+    {
+        await CarrinhoService.ClearAsync();
+        await LoadCart();
+    }
+
+    private async Task Checkout()
+    {
+        var isAuthenticated = await AuthService.IsAuthenticatedAsync();
+        if (!isAuthenticated)
+        {
+            Navigation.NavigateTo("/login");
+        }
+        else
+        {
+            Navigation.NavigateTo("/checkout");
+        }
+    }
+}

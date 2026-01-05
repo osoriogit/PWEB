@@ -1,0 +1,85 @@
+<div class="nav-menu">
+    <div class="nav-brand">
+        <span>?? MyCOLL</span>
+        <small>Gestão</small>
+    </div>
+    
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
+                ?? Início
+            </NavLink>
+        </div>
+        
+        <div class="nav-section">Catálogo</div>
+        
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="produtos">
+                ?? Produtos
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="categorias">
+                ??? Categorias
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="paises">
+                ?? Países
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="temas">
+                ?? Temas
+            </NavLink>
+        </div>
+        
+        <div class="nav-section">Vendas</div>
+        
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="encomendas">
+                ?? Encomendas
+            </NavLink>
+        </div>
+        
+        <div class="nav-section">Utilizadores</div>
+        
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="utilizadores">
+                ?? Utilizadores
+            </NavLink>
+        </div>
+    </nav>
+</div>
+
+<style>
+    .nav-brand {
+        padding: 1rem;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        margin-bottom: 1rem;
+    }
+    
+    .nav-brand span {
+        font-size: 1.5rem;
+        font-weight: bold;
+        display: block;
+    }
+    
+    .nav-brand small {
+        color: #95a5a6;
+        font-size: 0.8rem;
+    }
+    
+    .nav-section {
+        padding: 0.5rem 1rem;
+        margin-top: 1rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        color: #95a5a6;
+        letter-spacing: 1px;
+    }
+</style>
+
+@code {
+}

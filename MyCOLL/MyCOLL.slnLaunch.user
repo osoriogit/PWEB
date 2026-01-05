@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "APIRestFull\\APIRestFull.csproj",
+        "Action": "Start",
+        "DebugTarget": "APIRestFull"
+      },
+      {
+        "Path": "GestaoLoja\\GestaoLoja.csproj",
+        "Action": "Start",
+        "DebugTarget": "GestaoLoja"
+      },
+      {
+        "Path": "Cliente\\Web\\Web.csproj",
+        "Action": "Start",
+        "DebugTarget": "Web"
+      }
+    ]
+  }
+]

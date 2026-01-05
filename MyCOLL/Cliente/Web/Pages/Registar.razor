@@ -1,0 +1,142 @@
+@page "/registar"
+@inject IAuthService AuthService
+@inject NavigationManager Navigation
+
+<PageTitle>Registar - MyCOLL</PageTitle>
+
+<div style="max-width: 500px; margin: 2rem auto;">
+    <div class="cart-container">
+        <h2>Registar</h2>
+        
+        @if (!string.IsNullOrEmpty(errorMessage))
+        {
+            <div class="alert alert-danger">@errorMessage</div>
+        }
+        
+        @if (!string.IsNullOrEmpty(successMessage))
+        {
+            <div class="alert alert-success">@successMessage</div>
+        }
+        
+        <EditForm Model="registerModel" OnValidSubmit="HandleRegister">
+            <DataAnnotationsValidator />
+            
+            <div class="form-group">
+                <label class="form-label">Tipo de Conta</label>
+                <InputSelect @bind-Value="registerModel.Role" class="form-control">
+                    <option value="Cliente">Cliente</option>
+                    <option value="Fornecedor">Fornecedor</option>
+                </InputSelect>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Email *</label>
+                <InputText @bind-Value="registerModel.Email" class="form-control" type="email" />
+                <ValidationMessage For="@(() => registerModel.Email)" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Password *</label>
+                <InputText @bind-Value="registerModel.Password" class="form-control" type="password" />
+                <ValidationMessage For="@(() => registerModel.Password)" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Confirmar Password *</label>
+                <InputText @bind-Value="registerModel.ConfirmPassword" class="form-control" type="password" />
+                <ValidationMessage For="@(() => registerModel.ConfirmPassword)" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Nome</label>
+                <InputText @bind-Value="registerModel.Nome" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Apelido</label>
+                <InputText @bind-Value="registerModel.Apelido" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Morada</label>
+                <InputText @bind-Value="registerModel.Morada" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Código Postal</label>
+                <InputText @bind-Value="registerModel.CodigoPostal" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Cidade</label>
+                <InputText @bind-Value="registerModel.Cidade" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">País</label>
+                <InputText @bind-Value="registerModel.Pais" class="form-control" />
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">NIF</label>
+                <InputText @bind-Value="registerModel.NIF" class="form-control" />
+            </div>
+            
+            @if (registerModel.Role == "Fornecedor")
+            {
+                <div class="form-group">
+                    <label class="form-label">Nome da Empresa</label>
+                    <InputText @bind-Value="registerModel.NomeEmpresa" class="form-control" />
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Descrição da Empresa</label>
+                    <InputTextArea @bind-Value="registerModel.DescricaoEmpresa" class="form-control" rows="3" />
+                </div>
+            }
+            
+            <button type="submit" class="btn btn-primary btn-block" disabled="@isLoading">
+                @if (isLoading)
+                {
+                    <span>A registar...</span>
+                }
+                else
+                {
+                    <span>Registar</span>
+                }
+            </button>
+        </EditForm>
+        
+        <p style="margin-top: 1rem; text-align: center;">
+            Já tem conta? <a href="/login">Entrar</a>
+        </p>
+    </div>
+</div>
+
+@code {
+    private RegisterDTO registerModel = new();
+    private string? errorMessage;
+    private string? successMessage;
+    private bool isLoading;
+
+    private async Task HandleRegister()
+    {
+        isLoading = true;
+        errorMessage = null;
+        successMessage = null;
+
+        var result = await AuthService.RegisterAsync(registerModel);
+
+        if (result.Success)
+        {
+            successMessage = "Registo efetuado com sucesso! A sua conta está pendente de aprovação.";
+            registerModel = new RegisterDTO();
+        }
+        else
+        {
+            errorMessage = result.Message ?? "Erro ao registar";
+        }
+
+        isLoading = false;
+    }
+}

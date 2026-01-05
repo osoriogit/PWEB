@@ -1,0 +1,132 @@
+@page "/"
+@inject IProdutoService ProdutoService
+@inject ICategoriaService CategoriaService
+@inject IPaisService PaisService
+@inject ITemaService TemaService
+@inject NavigationManager Navigation
+
+<h1>MyCOLL</h1>
+
+@if (isLoading)
+{
+    <Loading />
+}
+else
+{
+    @* Featured Product *@
+    <FeaturedProduct Produto="produtoDestaque" OnVerDetalhesClick="() => NavigateToProduto(produtoDestaque?.Id ?? 0)" />
+
+    @* Category Slider *@
+    <CategorySlider Title="Tipo de Colecionável" 
+                    Items="categoriaItems" 
+                    SelectedId="selectedCategoriaId"
+                    OnSelected="OnCategoriaSelected" />
+
+    @* Country Slider *@
+    @if (paisItems.Count > 0)
+    {
+        <CategorySlider Title="País" 
+                        Items="paisItems" 
+                        SelectedId="selectedPaisId"
+                        OnSelected="OnPaisSelected" />
+    }
+
+    @* Theme Slider *@
+    @if (temaItems.Count > 0)
+    {
+        <CategorySlider Title="Tema" 
+                        Items="temaItems" 
+                        SelectedId="selectedTemaId"
+                        OnSelected="OnTemaSelected" />
+    }
+
+    @* Products Grid *@
+    <ProductGrid Produtos="produtos" OnProdutoSelected="NavigateToProduto" />
+}
+
+@code {
+    private bool isLoading = true;
+    private ProdutoDTO? produtoDestaque;
+    private List<ProdutoDTO> produtos = new();
+    private List<CategoriaDTO> categorias = new();
+    private List<PaisDTO> paises = new();
+    private List<TemaDTO> temas = new();
+
+    private List<CategorySlider.SliderItem> categoriaItems = new();
+    private List<CategorySlider.SliderItem> paisItems = new();
+    private List<CategorySlider.SliderItem> temaItems = new();
+
+    private int? selectedCategoriaId;
+    private int? selectedPaisId;
+    private int? selectedTemaId;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadDataAsync();
+    }
+
+    private async Task LoadDataAsync()
+    {
+        isLoading = true;
+
+        produtoDestaque = await ProdutoService.GetProdutoDestaqueAsync();
+        categorias = await CategoriaService.GetCategoriasAsync();
+        categoriaItems = categorias.Select(c => new CategorySlider.SliderItem
+        {
+            Id = c.Id,
+            Name = c.Nome,
+            ImageUrl = c.ImagemUrl
+        }).ToList();
+
+        paises = await PaisService.GetPaisesAsync();
+        paisItems = paises.Select(p => new CategorySlider.SliderItem
+        {
+            Id = p.Id,
+            Name = p.Nome,
+            ImageUrl = p.BandeiraUrl
+        }).ToList();
+
+        temas = await TemaService.GetTemasAsync();
+        temaItems = temas.Select(t => new CategorySlider.SliderItem
+        {
+            Id = t.Id,
+            Name = t.Nome,
+            ImageUrl = t.ImagemUrl
+        }).ToList();
+
+        await LoadProdutosAsync();
+        isLoading = false;
+    }
+
+    private async Task LoadProdutosAsync()
+    {
+        produtos = await ProdutoService.GetProdutosAsync(
+            categoriaId: selectedCategoriaId,
+            paisId: selectedPaisId,
+            temaId: selectedTemaId
+        );
+    }
+
+    private async Task OnCategoriaSelected(int id)
+    {
+        selectedCategoriaId = selectedCategoriaId == id ? null : id;
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnPaisSelected(int id)
+    {
+        selectedPaisId = selectedPaisId == id ? null : id;
+        await LoadProdutosAsync();
+    }
+
+    private async Task OnTemaSelected(int id)
+    {
+        selectedTemaId = selectedTemaId == id ? null : id;
+        await LoadProdutosAsync();
+    }
+
+    private void NavigateToProduto(int id)
+    {
+        Navigation.NavigateTo($"/produto/{id}");
+    }
+}

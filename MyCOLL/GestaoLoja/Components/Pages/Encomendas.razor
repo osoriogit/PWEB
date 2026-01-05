@@ -1,0 +1,225 @@
+@page "/encomendas"
+@using Microsoft.EntityFrameworkCore
+@inject ApplicationDbContext DbContext
+
+<PageTitle>Encomendas - Gestão MyCOLL</PageTitle>
+
+<h1>Gestão de Encomendas</h1>
+
+<div style="margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+    <select class="form-control" style="width: auto;" @onchange="OnEstadoFilter">
+        <option value="">Todos os Estados</option>
+        <option value="Pendente">Pendente</option>
+        <option value="Confirmada">Confirmada</option>
+        <option value="Expedida">Expedida</option>
+        <option value="Entregue">Entregue</option>
+        <option value="Cancelada">Cancelada</option>
+    </select>
+</div>
+
+@if (encomendas == null)
+{
+    <p>A carregar...</p>
+}
+else if (encomendas.Count == 0)
+{
+    <p>Nenhuma encomenda encontrada.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Data</th>
+                <th>Cliente</th>
+                <th>Itens</th>
+                <th>Total</th>
+                <th>Estado</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var enc in encomendasFiltradas)
+            {
+                <tr>
+                    <td>#@enc.Id</td>
+                    <td>@enc.DataEncomenda.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>@enc.Cliente?.Nome @enc.Cliente?.Apelido</td>
+                    <td>@enc.Itens.Count produto(s)</td>
+                    <td>@enc.Total.ToString("C")</td>
+                    <td>
+                        <span class="badge @GetEstadoBadgeClass(enc.Estado)">@enc.Estado</span>
+                    </td>
+                    <td>
+                        <button class="btn btn-sm btn-primary" @onclick="() => ShowDetalhes(enc)">Ver</button>
+                        @if (enc.Estado == "Pendente")
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => ConfirmarEncomenda(enc)">Confirmar</button>
+                            <button class="btn btn-sm btn-danger" @onclick="() => CancelarEncomenda(enc)">Cancelar</button>
+                        }
+                        else if (enc.Estado == "Confirmada")
+                        {
+                            <button class="btn btn-sm btn-info" @onclick="() => ExpedirEncomenda(enc)">Expedir</button>
+                        }
+                        else if (enc.Estado == "Expedida")
+                        {
+                            <button class="btn btn-sm btn-success" @onclick="() => EntregarEncomenda(enc)">Entregue</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@if (selectedEncomenda != null)
+{
+    <div class="modal-backdrop" @onclick="CloseDetalhes">
+        <div class="modal" style="max-width: 700px;" @onclick:stopPropagation="true">
+            <div class="modal-header">
+                <h3 class="modal-title">Encomenda #@selectedEncomenda.Id</h3>
+                <button class="modal-close" @onclick="CloseDetalhes">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                    <div>
+                        <strong>Cliente:</strong><br />
+                        @selectedEncomenda.Cliente?.Nome @selectedEncomenda.Cliente?.Apelido<br />
+                        @selectedEncomenda.Cliente?.Email
+                    </div>
+                    <div>
+                        <strong>Entrega:</strong><br />
+                        @selectedEncomenda.MoradaEntrega<br />
+                        @selectedEncomenda.CodigoPostalEntrega @selectedEncomenda.CidadeEntrega<br />
+                        @selectedEncomenda.PaisEntrega
+                    </div>
+                </div>
+                
+                <h4>Itens</h4>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Qtd</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in selectedEncomenda.Itens)
+                        {
+                            <tr>
+                                <td>@item.Produto?.Nome</td>
+                                <td>@item.PrecoUnitario.ToString("C")</td>
+                                <td>@item.Quantidade</td>
+                                <td>@item.Subtotal.ToString("C")</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" style="text-align: right;"><strong>Total:</strong></td>
+                            <td><strong>@selectedEncomenda.Total.ToString("C")</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+                
+                <div style="margin-top: 1rem;">
+                    <strong>Método de Pagamento:</strong> @selectedEncomenda.MetodoPagamento
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" @onclick="CloseDetalhes">Fechar</button>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private List<Encomenda>? encomendas;
+    private List<Encomenda> encomendasFiltradas = new();
+    private Encomenda? selectedEncomenda;
+    private string? estadoFilter;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        encomendas = await DbContext.Encomendas
+            .Include(e => e.Cliente)
+            .Include(e => e.Itens)
+                .ThenInclude(i => i.Produto)
+            .OrderByDescending(e => e.DataEncomenda)
+            .ToListAsync();
+        
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        if (encomendas == null) return;
+        
+        encomendasFiltradas = string.IsNullOrEmpty(estadoFilter)
+            ? encomendas.ToList()
+            : encomendas.Where(e => e.Estado == estadoFilter).ToList();
+    }
+
+    private void OnEstadoFilter(ChangeEventArgs e)
+    {
+        estadoFilter = e.Value?.ToString();
+        ApplyFilters();
+    }
+
+    private void ShowDetalhes(Encomenda enc)
+    {
+        selectedEncomenda = enc;
+    }
+
+    private void CloseDetalhes()
+    {
+        selectedEncomenda = null;
+    }
+
+    private async Task ConfirmarEncomenda(Encomenda enc)
+    {
+        enc.Estado = "Confirmada";
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private async Task CancelarEncomenda(Encomenda enc)
+    {
+        enc.Estado = "Cancelada";
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private async Task ExpedirEncomenda(Encomenda enc)
+    {
+        enc.Estado = "Expedida";
+        enc.DataExpedicao = DateTime.UtcNow;
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private async Task EntregarEncomenda(Encomenda enc)
+    {
+        enc.Estado = "Entregue";
+        await DbContext.SaveChangesAsync();
+        ApplyFilters();
+    }
+
+    private string GetEstadoBadgeClass(string estado) => estado switch
+    {
+        "Pendente" => "badge-warning",
+        "Confirmada" => "badge-info",
+        "Expedida" => "badge-primary",
+        "Entregue" => "badge-success",
+        "Cancelada" => "badge-danger",
+        _ => ""
+    };
+}

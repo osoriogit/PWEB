@@ -1,0 +1,47 @@
+@using Microsoft.AspNetCore.Components.Web
+
+<div class="slider-container">
+    <h3 class="slider-title">@Title</h3>
+    <div class="slider">
+        @foreach (var item in Items)
+        {
+            <div class="slider-item @(SelectedId == item.Id ? "active" : "")" @onclick="() => OnItemSelected(item.Id)">
+                @if (!string.IsNullOrEmpty(item.ImageUrl))
+                {
+                    <img src="@item.ImageUrl" alt="@item.Name" />
+                }
+                else
+                {
+                    <img src="https://via.placeholder.com/80" alt="@item.Name" />
+                }
+                <span>@item.Name</span>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string Title { get; set; } = string.Empty;
+
+    [Parameter]
+    public List<SliderItem> Items { get; set; } = new();
+
+    [Parameter]
+    public int? SelectedId { get; set; }
+
+    [Parameter]
+    public EventCallback<int> OnSelected { get; set; }
+
+    private async Task OnItemSelected(int id)
+    {
+        await OnSelected.InvokeAsync(id);
+    }
+
+    public class SliderItem
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string? ImageUrl { get; set; }
+    }
+}
